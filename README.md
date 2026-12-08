@@ -1,4 +1,4 @@
 # fpl-agent
 
-**Last data pull:** 2026-12-02 00:47 UTC
+**Last data pull:** 2026-12-08 17:29 UTC
 
